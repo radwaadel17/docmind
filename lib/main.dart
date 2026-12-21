@@ -1,5 +1,6 @@
 import 'package:device_preview/device_preview.dart';
 import 'package:docmind/splash_feature/presentation/view/splash_view.dart';
+import 'package:docmind/utlis/app_colors.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
@@ -18,6 +19,10 @@ class DocMind extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      theme: ThemeData(
+        fontFamily: 'Inter',
+        scaffoldBackgroundColor: AppColors.background,
+      ),
       locale: DevicePreview.locale(context),
       builder: DevicePreview.appBuilder,
       debugShowCheckedModeBanner: false,

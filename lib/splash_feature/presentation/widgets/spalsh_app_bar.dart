@@ -13,51 +13,54 @@ class SplashAppBar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Row(
-      children: [
-        Container(
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(10),
-            boxShadow: [
-              BoxShadow(
-                color: AppColors.primary.withValues(alpha: 0.2),
-                blurRadius: 12,
-                offset: const Offset(0, 4),
-              ),
-            ],
-          ),
-          child: SvgPicture.asset(
-            Assets.assetsIllustrationsLogoMark,
-            width: 34,
-            height: 34,
-          ),
-        ),
-        const SizedBox(width: 10),
-        Text(
-          title,
-          style: AppTextStyles.textStyle20SemiBold(context).copyWith(
-            fontWeight: FontWeight.w700,
-            letterSpacing: -0.3,
-          ),
-        ),
-        const Spacer(),
-        TextButton(
-          onPressed: onSkip ?? () {},
-          style: TextButton.styleFrom(
-            foregroundColor: AppColors.muted,
-            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
-            minimumSize: Size.zero,
-            tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-          ),
-          child: Text(
-            subtitle,
-            style: AppTextStyles.textStyle15Regular(context).copyWith(
-              color: AppColors.muted,
-              fontWeight: FontWeight.w500,
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 8),
+      child: Row(
+        children: [
+          Container(
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(10),
+              boxShadow: [
+                BoxShadow(
+                  color: AppColors.primary.withValues(alpha: 0.2),
+                  blurRadius: 12,
+                  offset: const Offset(0, 4),
+                ),
+              ],
+            ),
+            child: SvgPicture.asset(
+              Assets.assetsIllustrationsLogoMark,
+              width: 34,
+              height: 34,
             ),
           ),
-        ),
-      ],
+          const SizedBox(width: 10),
+          Text(
+            title,
+            style: AppTextStyles.textStyle20SemiBold(context).copyWith(
+              fontWeight: FontWeight.w700,
+              letterSpacing: -0.3,
+            ),
+          ),
+          const Spacer(),
+          TextButton(
+            onPressed: onSkip ?? () {},
+            style: TextButton.styleFrom(
+              foregroundColor: AppColors.muted,
+              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
+              minimumSize: Size.zero,
+              tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+            ),
+            child: Text(
+              subtitle,
+              style: AppTextStyles.textStyle15Regular(context).copyWith(
+                color: AppColors.muted,
+                fontWeight: FontWeight.w500,
+              ),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }

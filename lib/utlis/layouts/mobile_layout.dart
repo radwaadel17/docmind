@@ -23,11 +23,11 @@ class MobileLayout extends StatelessWidget {
   Widget build(BuildContext context) {
     return SafeArea(
       child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 8),
+        padding: const EdgeInsets.symmetric(horizontal: 16),
         child: Column(
           children: [
             SplashAppBar(onSkip: onSkip, title: 'DocuMind', subtitle: 'Skip'),
-           
+            Spacer(),
             const WelcomeHeroImage(),
             Spacer(),
             const TitleSplash(),

@@ -1,4 +1,5 @@
 import 'package:docmind/splash_feature/presentation/widgets/splash_view_body.dart';
+import 'package:docmind/utlis/app_colors.dart';
 import 'package:flutter/material.dart';
 
 class SpalshView extends StatelessWidget {
@@ -6,6 +7,9 @@ class SpalshView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const SpalshViewBody();
+    return const Scaffold(
+      backgroundColor: AppColors.background,
+      body: SpalshViewBody(),
+    );
   }
 }

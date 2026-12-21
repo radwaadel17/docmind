@@ -93,7 +93,7 @@ class WelcomeHeroImage extends StatelessWidget {
     return Center(
       child: FittedBox(
         fit: BoxFit.scaleDown,
-        child: SvgPicture.asset(Assets.illustrationsWelcomeHero),
+        child: SvgPicture.asset(Assets.assetsIllustrationsWelcomeHero),
       ),
     );
   }
@@ -109,7 +109,7 @@ class PrivacyNote extends StatelessWidget {
         mainAxisSize: MainAxisSize.min,
         children: [
           SvgPicture.asset(
-            Assets.iconsLock,
+            Assets.assetsIconsLock,
             width: 14,
             height: 14,
             colorFilter: const ColorFilter.mode(

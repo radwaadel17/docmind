@@ -27,7 +27,7 @@ class SplashAppBar extends StatelessWidget {
             ],
           ),
           child: SvgPicture.asset(
-            Assets.illustrationsLogoMark,
+            Assets.assetsIllustrationsLogoMark,
             width: 34,
             height: 34,
           ),

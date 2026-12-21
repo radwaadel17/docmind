@@ -1,116 +1,109 @@
 // ignore_for_file: prefer_single_quotes
 class Assets {
   Assets._();
-
-  // ── Icons ──────────────────────────────────────────────────────────────────
-
-  /// Assets for iconsAlert
+  
+  /// Assets for assetsIconsAlert
   /// assets/icons/alert.svg
-  static const String iconsAlert = "assets/icons/alert.svg";
+  static const String assetsIconsAlert = "assets/icons/alert.svg";
 
-  /// Assets for iconsArrowLeft
+  /// Assets for assetsIconsArrowLeft
   /// assets/icons/arrow-left.png
-  static const String iconsArrowLeft = "assets/icons/arrow-left.png";
+  static const String assetsIconsArrowLeft = "assets/icons/arrow-left.png";
 
-  /// Assets for iconsBook
+  /// Assets for assetsIconsBook
   /// assets/icons/book.svg
-  static const String iconsBook = "assets/icons/book.svg";
+  static const String assetsIconsBook = "assets/icons/book.svg";
 
-  /// Assets for iconsChat
+  /// Assets for assetsIconsChat
   /// assets/icons/chat.svg
-  static const String iconsChat = "assets/icons/chat.svg";
+  static const String assetsIconsChat = "assets/icons/chat.svg";
 
-  /// Assets for iconsCheck
+  /// Assets for assetsIconsCheck
   /// assets/icons/check.svg
-  static const String iconsCheck = "assets/icons/check.svg";
+  static const String assetsIconsCheck = "assets/icons/check.svg";
 
-  /// Assets for iconsChevronLeft
+  /// Assets for assetsIconsChevronLeft
   /// assets/icons/chevron-left.svg
-  static const String iconsChevronLeft = "assets/icons/chevron-left.svg";
+  static const String assetsIconsChevronLeft = "assets/icons/chevron-left.svg";
 
-  /// Assets for iconsChevronRight
+  /// Assets for assetsIconsChevronRight
   /// assets/icons/chevron-right.svg
-  static const String iconsChevronRight = "assets/icons/chevron-right.svg";
+  static const String assetsIconsChevronRight = "assets/icons/chevron-right.svg";
 
-  /// Assets for iconsClose
+  /// Assets for assetsIconsClose
   /// assets/icons/close.svg
-  static const String iconsClose = "assets/icons/close.svg";
+  static const String assetsIconsClose = "assets/icons/close.svg";
 
-  /// Assets for iconsEllipsis
+  /// Assets for assetsIconsEllipsis
   /// assets/icons/ellipsis.svg
-  static const String iconsEllipsis = "assets/icons/ellipsis.svg";
+  static const String assetsIconsEllipsis = "assets/icons/ellipsis.svg";
 
-  /// Assets for iconsEye
+  /// Assets for assetsIconsEye
   /// assets/icons/eye.png
-  static const String iconsEye = "assets/icons/eye.png";
+  static const String assetsIconsEye = "assets/icons/eye.png";
 
-  /// Assets for iconsEyeOff
+  /// Assets for assetsIconsEyeOff
   /// assets/icons/eye-off.png
-  static const String iconsEyeOff = "assets/icons/eye-off.png";
+  static const String assetsIconsEyeOff = "assets/icons/eye-off.png";
 
-  /// Assets for iconsFile
+  /// Assets for assetsIconsFile
   /// assets/icons/file.svg
-  static const String iconsFile = "assets/icons/file.svg";
+  static const String assetsIconsFile = "assets/icons/file.svg";
 
-  /// Assets for iconsFileText
+  /// Assets for assetsIconsFileText
   /// assets/icons/file-text.svg
-  static const String iconsFileText = "assets/icons/file-text.svg";
+  static const String assetsIconsFileText = "assets/icons/file-text.svg";
 
-  /// Assets for iconsLock
+  /// Assets for assetsIconsLock
   /// assets/icons/lock.svg
-  static const String iconsLock = "assets/icons/lock.svg";
+  static const String assetsIconsLock = "assets/icons/lock.svg";
 
-  /// Assets for iconsMail
+  /// Assets for assetsIconsMail
   /// assets/icons/mail.png
-  static const String iconsMail = "assets/icons/mail.png";
+  static const String assetsIconsMail = "assets/icons/mail.png";
 
-  /// Assets for iconsMoreVertical
+  /// Assets for assetsIconsMoreVertical
   /// assets/icons/more-vertical.svg
-  static const String iconsMoreVertical = "assets/icons/more-vertical.svg";
+  static const String assetsIconsMoreVertical = "assets/icons/more-vertical.svg";
 
-  /// Assets for iconsQuote
+  /// Assets for assetsIconsQuote
   /// assets/icons/quote.svg
-  static const String iconsQuote = "assets/icons/quote.svg";
+  static const String assetsIconsQuote = "assets/icons/quote.svg";
 
-  /// Assets for iconsSearch
+  /// Assets for assetsIconsSearch
   /// assets/icons/search.svg
-  static const String iconsSearch = "assets/icons/search.svg";
+  static const String assetsIconsSearch = "assets/icons/search.svg";
 
-  /// Assets for iconsSend
+  /// Assets for assetsIconsSend
   /// assets/icons/send.svg
-  static const String iconsSend = "assets/icons/send.svg";
+  static const String assetsIconsSend = "assets/icons/send.svg";
 
-  /// Assets for iconsSparkle
+  /// Assets for assetsIconsSparkle
   /// assets/icons/sparkle.svg
-  static const String iconsSparkle = "assets/icons/sparkle.svg";
+  static const String assetsIconsSparkle = "assets/icons/sparkle.svg";
 
-  /// Assets for iconsUpload
+  /// Assets for assetsIconsUpload
   /// assets/icons/upload.svg
-  static const String iconsUpload = "assets/icons/upload.svg";
+  static const String assetsIconsUpload = "assets/icons/upload.svg";
 
-  /// Assets for iconsUser
+  /// Assets for assetsIconsUser
   /// assets/icons/user.png
-  static const String iconsUser = "assets/icons/user.png";
+  static const String assetsIconsUser = "assets/icons/user.png";
 
-  // ── Illustrations ──────────────────────────────────────────────────────────
-
-  /// Assets for illustrationsEmptyState
+  /// Assets for assetsIllustrationsEmptyState
   /// assets/illustrations/empty-state.svg
-  static const String illustrationsEmptyState =
-      "assets/illustrations/empty-state.svg";
+  static const String assetsIllustrationsEmptyState = "assets/illustrations/empty-state.svg";
 
-  /// Assets for illustrationsLogoMark
+  /// Assets for assetsIllustrationsLogoMark
   /// assets/illustrations/logo-mark.svg
-  static const String illustrationsLogoMark =
-      "assets/illustrations/logo-mark.svg";
+  static const String assetsIllustrationsLogoMark = "assets/illustrations/logo-mark.svg";
 
-  /// Assets for illustrationsSplashLogo
+  /// Assets for assetsIllustrationsSplashLogo
   /// assets/illustrations/splash-logo.svg
-  static const String illustrationsSplashLogo =
-      "assets/illustrations/splash-logo.svg";
+  static const String assetsIllustrationsSplashLogo = "assets/illustrations/splash-logo.svg";
 
-  /// Assets for illustrationsWelcomeHero
+  /// Assets for assetsIllustrationsWelcomeHero
   /// assets/illustrations/welcome-hero.svg
-  static const String illustrationsWelcomeHero =
-      "assets/illustrations/welcome-hero.svg";
+  static const String assetsIllustrationsWelcomeHero = "assets/illustrations/welcome-hero.svg";
 }
+

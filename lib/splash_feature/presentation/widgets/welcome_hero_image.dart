@@ -7,7 +7,7 @@ class WelcomeHeroImage extends StatefulWidget {
   const WelcomeHeroImage({
     super.key,
     this.floatDistance = 6.0,
-    this.duration = const Duration(milliseconds: 800),
+    this.duration = const Duration( microseconds: 800),
   });
 
   final double floatDistance;

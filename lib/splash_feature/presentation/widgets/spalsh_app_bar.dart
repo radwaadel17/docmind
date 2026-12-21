@@ -53,7 +53,7 @@ class SplashAppBar extends StatelessWidget {
             ),
             child: Text(
               subtitle,
-              style: AppTextStyles.textStyle15Regular(context).copyWith(
+              style: AppTextStyles.textStyle13Regular(context).copyWith(
                 color: AppColors.muted,
                 fontWeight: FontWeight.w500,
               ),

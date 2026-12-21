@@ -1,3 +1,4 @@
+import 'package:docmind/splash_feature/presentation/view/splash_view.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -10,7 +11,7 @@ class DocMind extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return const MaterialApp(
-      home: Scaffold(),
+      home: SpalshView(),
     );
   }
 }

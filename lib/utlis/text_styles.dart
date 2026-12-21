@@ -11,6 +11,7 @@ class AppTextStyles {
       fontSize: getResponsiveFontSize(context, fontSize: 32),
       fontWeight: FontWeight.w700,
       color: AppColors.ink,
+      fontFamily: 'Inter'
     );
   }
 
@@ -20,6 +21,14 @@ class AppTextStyles {
       fontSize: getResponsiveFontSize(context, fontSize: 28),
       fontWeight: FontWeight.w700,
       color: AppColors.ink,
+      fontFamily: 'Inter'
+    );
+  }
+   static TextStyle textStyle24Bold(BuildContext context) {
+    return TextStyle(
+      fontSize: getResponsiveFontSize(context, fontSize: 24),
+      fontWeight: FontWeight.w700,
+      color: AppColors.ink,fontFamily: 'Inter'
     );
   }
 
@@ -28,7 +37,7 @@ class AppTextStyles {
     return TextStyle(
       fontSize: getResponsiveFontSize(context, fontSize: 20),
       fontWeight: FontWeight.w600,
-      color: AppColors.ink,
+      color: AppColors.ink,fontFamily: 'Inter'
     );
   }
 
@@ -37,7 +46,7 @@ class AppTextStyles {
     return TextStyle(
       fontSize: getResponsiveFontSize(context, fontSize: 15),
       fontWeight: FontWeight.w400,
-      color: const Color(0xFF475467),
+      color: const Color(0xFF475467),fontFamily: 'Inter'
     );
   }
 
@@ -46,7 +55,7 @@ class AppTextStyles {
     return TextStyle(
       fontSize: getResponsiveFontSize(context, fontSize: 15),
       fontWeight: FontWeight.w600,
-      color: AppColors.ink,
+      color: AppColors.ink,fontFamily: 'Inter'
     );
   }
 
@@ -55,7 +64,7 @@ class AppTextStyles {
     return TextStyle(
       fontSize: getResponsiveFontSize(context, fontSize: 13),
       fontWeight: FontWeight.w400,
-      color: AppColors.muted,
+      color: AppColors.muted,fontFamily: 'Inter'
     );
   }
 
@@ -64,7 +73,7 @@ class AppTextStyles {
     return TextStyle(
       fontSize: getResponsiveFontSize(context, fontSize: 12),
       fontWeight: FontWeight.w700,
-      color: AppColors.muted,
+      color: AppColors.muted,fontFamily: 'Inter'
     );
   }
 
@@ -73,7 +82,7 @@ class AppTextStyles {
     return TextStyle(
       fontSize: getResponsiveFontSize(context, fontSize: 16),
       fontWeight: FontWeight.w600,
-      color: AppColors.surface,
+      color: AppColors.surface,fontFamily: 'Inter'
     );
   }
 
@@ -82,7 +91,7 @@ class AppTextStyles {
     return TextStyle(
       fontSize: getResponsiveFontSize(context, fontSize: 13),
       fontWeight: FontWeight.w600,
-      color: AppColors.primary,
+      color: AppColors.primary,fontFamily: 'Inter'
     );
   }
 }

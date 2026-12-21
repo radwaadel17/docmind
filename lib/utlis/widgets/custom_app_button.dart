@@ -12,7 +12,7 @@ class CustomButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 8),
+      padding: const EdgeInsets.symmetric(horizontal: 8 , vertical: 4),
       child: SizedBox(
         height: 54,
         width: double.infinity,
@@ -29,7 +29,7 @@ class CustomButton extends StatelessWidget {
           ),
           child: Text(
             buttonText,
-            style: buttonColor == AppColors.primary ? AppTextStyles.textStyle16SemiBold(context) : AppTextStyles.textStyle16SemiBold(context).copyWith(color:AppColors.muted),
+            style: buttonColor == AppColors.primary ? AppTextStyles.textStyle13SemiBold(context).copyWith(color: AppColors.surface) : AppTextStyles.textStyle13SemiBold(context).copyWith(color: AppColors.muted),
           ),
         ),
       ),

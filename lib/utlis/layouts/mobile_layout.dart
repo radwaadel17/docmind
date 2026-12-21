@@ -1,7 +1,7 @@
 import 'package:docmind/splash_feature/presentation/widgets/spalsh_app_bar.dart';
 import 'package:docmind/splash_feature/presentation/widgets/welcome_hero_image.dart';
 import 'package:docmind/utlis/app_colors.dart';
-import 'package:docmind/utlis/layouts/privacy_note.dart';
+import 'package:docmind/splash_feature/presentation/widgets/privacy_note.dart';
 import 'package:docmind/utlis/text_styles.dart';
 import 'package:docmind/utlis/widgets/custom_app_button.dart';
 import 'package:flutter/material.dart';
@@ -27,24 +27,30 @@ class MobileLayout extends StatelessWidget {
         child: Column(
           children: [
             SplashAppBar(onSkip: onSkip, title: 'DocuMind', subtitle: 'Skip'),
+            Spacer() ,
             const WelcomeHeroImage(),
+             Spacer() ,
             Text(
               'Understand any PDF in minutes.',
-              style: AppTextStyles.textStyle28Bold(
+              style: AppTextStyles.textStyle24Bold(
                 context,
               )
             ),
+           
             Text(
               'Upload a document and DocuMind gives you the summary, then answers your questions with the exact page it used.'  , 
               style: AppTextStyles.textStyle13Regular(
                 context,
               )
             ),
-            
+            Spacer() ,
             CustomButton(onGetStarted: onGetStarted, buttonText: 'Get Started', buttonColor: AppColors.primary),
-            CustomButton(onGetStarted: onGetStarted, buttonText: 'Already have an account?', buttonColor: AppColors.surface),
+            CustomButton(onGetStarted: onGetStarted, buttonText: 'I already have an account', buttonColor: AppColors.surface),
+            Spacer() ,
             const PrivacyNote(),
-           
+             Spacer() ,
+
+
           ],
         ),
       ),

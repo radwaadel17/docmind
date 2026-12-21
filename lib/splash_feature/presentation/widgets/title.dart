@@ -8,7 +8,7 @@ class TitleSplash extends StatelessWidget {
   Widget build(BuildContext context) {
     return Text(
       'Understand any PDF in minutes.',
-      style: AppTextStyles.textStyle24Bold(context),
+      style: AppTextStyles.textStyle29BoldW600(context),
     );
   }
 }

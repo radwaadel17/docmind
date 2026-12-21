@@ -12,9 +12,9 @@ class WelcomeHeroImage extends StatelessWidget {
       child: FittedBox(
         fit: BoxFit.scaleDown,
         child: Shadex(
-          shadowColor: const Color(0x1A101828).withOpacity(0.09),
+          shadowColor: const Color(0x1A101828).withOpacity(0.15),
           shadowBlurRadius: 20,
-          shadowOffset: const Offset(0, 14),
+          shadowOffset: const Offset(0, 25),
           child: SvgPicture.asset(Assets.assetsIllustrationsWelcomeHero)),
       ),
     );

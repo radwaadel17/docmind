@@ -24,6 +24,14 @@ class AppTextStyles {
       fontFamily: 'Inter'
     );
   }
+  static TextStyle textStyle29BoldW600(BuildContext context) {
+    return TextStyle(
+      fontSize: getResponsiveFontSize(context, fontSize: 29),
+      fontWeight: FontWeight.w600,
+      color: AppColors.ink,
+      fontFamily: 'Inter'
+    );
+  }
    static TextStyle textStyle24Bold(BuildContext context) {
     return TextStyle(
       fontSize: getResponsiveFontSize(context, fontSize: 24),
@@ -67,6 +75,20 @@ class AppTextStyles {
       color: AppColors.muted,fontFamily: 'Inter'
     );
   }
+  static TextStyle textStyle14Regular(BuildContext context) {
+    return TextStyle(
+      fontSize: getResponsiveFontSize(context, fontSize: 14),
+      fontWeight: FontWeight.w400,
+      color: AppColors.muted,fontFamily: 'Inter'
+    );
+  }
+  static TextStyle textStyle11Regular(BuildContext context) {
+    return TextStyle(
+      fontSize: getResponsiveFontSize(context, fontSize: 11),
+      fontWeight: FontWeight.w400,
+      color: AppColors.muted,fontFamily: 'Inter'
+    );
+  }
 
   /// Overline (12 / Bold / #667085)
   static TextStyle textStyle12Bold(BuildContext context) {
@@ -85,6 +107,13 @@ class AppTextStyles {
       color: AppColors.surface,fontFamily: 'Inter'
     );
   }
+    static TextStyle textStyle14SemiBold(BuildContext context) {
+    return TextStyle(
+      fontSize: getResponsiveFontSize(context, fontSize: 14),
+      fontWeight: FontWeight.w600,
+      color: AppColors.surface,fontFamily: 'Inter'
+    );
+  }
 
   /// Chip (13 / SemiBold / #4F46E5)
   static TextStyle textStyle13SemiBold(BuildContext context) {
@@ -94,7 +123,10 @@ class AppTextStyles {
       color: AppColors.primary,fontFamily: 'Inter'
     );
   }
+  
 }
+
+
 
 double getResponsiveFontSize(context, {required double fontSize}) {
   double scaleFactor = getScaleFactor(context);

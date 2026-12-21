@@ -8,7 +8,7 @@ class SubTitle extends StatelessWidget {
   Widget build(BuildContext context) {
     return Text(
       'Upload a document and DocuMind gives you the summary, then answers your questions with the exact page it used.',
-      style: AppTextStyles.textStyle13Regular(context),
+      style: AppTextStyles.textStyle14Regular(context),
     );
   }
 }

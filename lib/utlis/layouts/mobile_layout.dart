@@ -27,7 +27,7 @@ class MobileLayout extends StatelessWidget {
         child: Column(
           children: [
             SplashAppBar(onSkip: onSkip, title: 'DocuMind', subtitle: 'Skip'),
-            Spacer(),
+           
             const WelcomeHeroImage(),
             Spacer(),
             const TitleSplash(),

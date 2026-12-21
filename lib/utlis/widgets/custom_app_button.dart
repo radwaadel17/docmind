@@ -29,7 +29,7 @@ class CustomButton extends StatelessWidget {
           ),
           child: Text(
             buttonText,
-            style: buttonColor == AppColors.primary ? AppTextStyles.textStyle13SemiBold(context).copyWith(color: AppColors.surface) : AppTextStyles.textStyle13SemiBold(context).copyWith(color: AppColors.muted),
+            style: buttonColor == AppColors.primary ? AppTextStyles.textStyle14SemiBold(context).copyWith(color: AppColors.surface) : AppTextStyles.textStyle14SemiBold(context).copyWith(color: AppColors.muted),
           ),
         ),
       ),

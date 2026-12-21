@@ -25,7 +25,7 @@ class PrivacyNote extends StatelessWidget {
           Flexible(
             child: Text(
               'PDF up to 100 MB  your files stay private',
-              style: AppTextStyles.textStyle13Regular(
+              style: AppTextStyles.textStyle11Regular(
                 context,
               ).copyWith(color: const Color(0xFF8491A3)),
               overflow: TextOverflow.ellipsis,

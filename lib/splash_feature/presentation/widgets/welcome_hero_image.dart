@@ -7,7 +7,7 @@ class WelcomeHeroImage extends StatefulWidget {
   const WelcomeHeroImage({
     super.key,
     this.floatDistance = 6.0,
-    this.duration = const Duration( microseconds: 800),
+    this.duration = const Duration(milliseconds: 800),
   });
 
   final double floatDistance;
@@ -50,7 +50,7 @@ class _WelcomeHeroImageState extends State<WelcomeHeroImage>
             return Transform.translate(
               offset: Offset(0, offsetY),
               child: Shadex(
-                shadowColor: const Color(0x1A101828).withOpacity(0.15),
+                shadowColor: const Color(0x1A101828).withOpacity(0.1),
                 shadowBlurRadius: 20 + (6 * t),
                 shadowOffset: Offset(0, 25 + (6 * t)),
                 child: child!,

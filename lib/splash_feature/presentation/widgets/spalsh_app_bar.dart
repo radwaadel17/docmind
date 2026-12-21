@@ -37,7 +37,7 @@ class SplashAppBar extends StatelessWidget {
           const SizedBox(width: 10),
           Text(
             title,
-            style: AppTextStyles.textStyle20SemiBold(context).copyWith(
+            style: AppTextStyles.textStyle29BoldW600(context).copyWith(
               fontWeight: FontWeight.w700,
               letterSpacing: -0.3,
             ),
@@ -53,7 +53,7 @@ class SplashAppBar extends StatelessWidget {
             ),
             child: Text(
               subtitle,
-              style: AppTextStyles.textStyle13Regular(context).copyWith(
+              style: AppTextStyles.textStyle11Regular(context).copyWith(
                 color: AppColors.muted,
                 fontWeight: FontWeight.w500,
               ),

@@ -8,6 +8,10 @@ class Assets {
   /// assets/icons/alert.svg
   static const String iconsAlert = "assets/icons/alert.svg";
 
+  /// Assets for iconsArrowLeft
+  /// assets/icons/arrow-left.png
+  static const String iconsArrowLeft = "assets/icons/arrow-left.png";
+
   /// Assets for iconsBook
   /// assets/icons/book.svg
   static const String iconsBook = "assets/icons/book.svg";
@@ -36,6 +40,14 @@ class Assets {
   /// assets/icons/ellipsis.svg
   static const String iconsEllipsis = "assets/icons/ellipsis.svg";
 
+  /// Assets for iconsEye
+  /// assets/icons/eye.png
+  static const String iconsEye = "assets/icons/eye.png";
+
+  /// Assets for iconsEyeOff
+  /// assets/icons/eye-off.png
+  static const String iconsEyeOff = "assets/icons/eye-off.png";
+
   /// Assets for iconsFile
   /// assets/icons/file.svg
   static const String iconsFile = "assets/icons/file.svg";
@@ -47,6 +59,10 @@ class Assets {
   /// Assets for iconsLock
   /// assets/icons/lock.svg
   static const String iconsLock = "assets/icons/lock.svg";
+
+  /// Assets for iconsMail
+  /// assets/icons/mail.png
+  static const String iconsMail = "assets/icons/mail.png";
 
   /// Assets for iconsMoreVertical
   /// assets/icons/more-vertical.svg
@@ -71,6 +87,10 @@ class Assets {
   /// Assets for iconsUpload
   /// assets/icons/upload.svg
   static const String iconsUpload = "assets/icons/upload.svg";
+
+  /// Assets for iconsUser
+  /// assets/icons/user.png
+  static const String iconsUser = "assets/icons/user.png";
 
   // ── Illustrations ──────────────────────────────────────────────────────────
 

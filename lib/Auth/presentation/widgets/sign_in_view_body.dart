@@ -29,6 +29,7 @@ class _SignInViewBodyState extends State<SignInViewBody> {
  void _onSignInPressed() {
     final bool isFormValid = _formkey.currentState?.validate() ?? false;
     if (!isFormValid) return;
+    Navigator.pushReplacementNamed(context, RoutesName.homeScreen);
   }
   @override
   Widget build(BuildContext context) {

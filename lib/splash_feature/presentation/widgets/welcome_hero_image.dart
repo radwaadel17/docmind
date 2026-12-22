@@ -1,4 +1,4 @@
-import 'package:docmind/utlis/assets.dart';
+import 'package:docmind/core/utlis/assets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:shadex/shadex.dart';

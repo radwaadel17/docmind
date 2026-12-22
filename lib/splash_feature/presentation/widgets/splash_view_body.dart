@@ -1,7 +1,7 @@
-import 'package:docmind/utlis/layouts/adaptive_layout.dart';
-import 'package:docmind/utlis/layouts/big_size_layout.dart';
-import 'package:docmind/utlis/layouts/mobile_layout.dart';
-import 'package:docmind/utlis/layouts/tablet_layout.dart';
+import 'package:docmind/core/utlis/layouts/adaptive_layout.dart';
+import 'package:docmind/core/utlis/layouts/big_size_layout.dart';
+import 'package:docmind/core/utlis/layouts/mobile_layout.dart';
+import 'package:docmind/core/utlis/layouts/tablet_layout.dart';
 import 'package:flutter/material.dart';
 
 class SpalshViewBody extends StatelessWidget {

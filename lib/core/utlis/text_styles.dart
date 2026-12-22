@@ -1,5 +1,5 @@
-import 'package:docmind/utlis/app_colors.dart';
-import 'package:docmind/utlis/layouts/size_config.dart';
+import 'package:docmind/core/utlis/app_colors.dart';
+import 'package:docmind/core/utlis/layouts/size_config.dart';
 import 'package:flutter/material.dart';
 
 class AppTextStyles {

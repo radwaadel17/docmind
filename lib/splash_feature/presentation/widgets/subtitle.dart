@@ -1,4 +1,4 @@
-import 'package:docmind/utlis/text_styles.dart';
+import 'package:docmind/core/utlis/text_styles.dart';
 import 'package:flutter/material.dart';
 
 class SubTitle extends StatelessWidget {

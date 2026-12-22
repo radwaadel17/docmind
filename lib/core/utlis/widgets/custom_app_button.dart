@@ -1,5 +1,5 @@
-import 'package:docmind/utlis/app_colors.dart';
-import 'package:docmind/utlis/text_styles.dart';
+import 'package:docmind/core/utlis/app_colors.dart';
+import 'package:docmind/core/utlis/text_styles.dart';
 import 'package:flutter/material.dart';
 
 class CustomButton extends StatelessWidget {

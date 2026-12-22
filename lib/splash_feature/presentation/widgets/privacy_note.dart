@@ -1,5 +1,5 @@
-import 'package:docmind/utlis/assets.dart';
-import 'package:docmind/utlis/text_styles.dart';
+import 'package:docmind/core/utlis/assets.dart';
+import 'package:docmind/core/utlis/text_styles.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 

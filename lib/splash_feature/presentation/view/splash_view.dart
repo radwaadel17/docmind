@@ -1,5 +1,5 @@
 import 'package:docmind/splash_feature/presentation/widgets/splash_view_body.dart';
-import 'package:docmind/utlis/app_colors.dart';
+import 'package:docmind/core/utlis/app_colors.dart';
 import 'package:flutter/material.dart';
 
 class SpalshView extends StatelessWidget {

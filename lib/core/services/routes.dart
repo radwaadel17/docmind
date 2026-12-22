@@ -1,6 +1,7 @@
 import 'package:docmind/Auth/presentation/views/login_view.dart';
 import 'package:docmind/Auth/presentation/views/sign_up_view.dart';
 import 'package:docmind/core/utlis/routes_name.dart';
+import 'package:docmind/home/presentation/views/home_view.dart';
 import 'package:docmind/splash_feature/presentation/view/splash_view.dart';
 import 'package:flutter/material.dart';
 
@@ -19,6 +20,11 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
       case RoutesName.loginScreen:
       return MaterialPageRoute(
         builder: (_) => const SignInView(),
+        settings: settings,
+      );
+      case RoutesName.homeScreen:
+      return MaterialPageRoute(
+        builder: (_) => const HomeView(),
         settings: settings,
       );
 

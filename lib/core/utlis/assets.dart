@@ -39,12 +39,12 @@ class Assets {
   static const String assetsIconsEllipsis = "assets/icons/ellipsis.svg";
 
   /// Assets for assetsIconsEye
-  /// assets/icons/eye.png
-  static const String assetsIconsEye = "assets/icons/eye.png";
+  /// assets/icons/eye.svg
+  static const String assetsIconsEye = "assets/icons/eye.svg";
 
   /// Assets for assetsIconsEyeOff
-  /// assets/icons/eye-off.png
-  static const String assetsIconsEyeOff = "assets/icons/eye-off.png";
+  /// assets/icons/eye-off.svg
+  static const String assetsIconsEyeOff = "assets/icons/eye-off.svg";
 
   /// Assets for assetsIconsFile
   /// assets/icons/file.svg
@@ -54,13 +54,17 @@ class Assets {
   /// assets/icons/file-text.svg
   static const String assetsIconsFileText = "assets/icons/file-text.svg";
 
+  /// Assets for assetsIconsGoogle
+  /// assets/icons/google.svg
+  static const String assetsIconsGoogle = "assets/icons/google.svg";
+
   /// Assets for assetsIconsLock
   /// assets/icons/lock.svg
   static const String assetsIconsLock = "assets/icons/lock.svg";
 
   /// Assets for assetsIconsMail
-  /// assets/icons/mail.png
-  static const String assetsIconsMail = "assets/icons/mail.png";
+  /// assets/icons/mail.svg
+  static const String assetsIconsMail = "assets/icons/mail.svg";
 
   /// Assets for assetsIconsMoreVertical
   /// assets/icons/more-vertical.svg

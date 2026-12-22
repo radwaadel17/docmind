@@ -16,9 +16,9 @@ class MobileLayout extends StatelessWidget {
   });
   final VoidCallback? onSkip;
   final VoidCallback? onAlreadyHaveAccount;
-    onGetStarted(BuildContext context) {
-     Navigator.pushReplacementNamed(context, RoutesName.loginScreen);
-}
+   void _onGetStarted(BuildContext context) {
+    Navigator.pushReplacementNamed(context, RoutesName.loginScreen);
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -35,7 +35,7 @@ class MobileLayout extends StatelessWidget {
             const SubTitle(),
             Spacer(),
             CustomButton(
-              onGetStarted: () => onGetStarted(context),
+              onGetStarted: () => _onGetStarted(context),
               buttonText: 'Get Started',
               buttonColor: AppColors.primary,
             ),

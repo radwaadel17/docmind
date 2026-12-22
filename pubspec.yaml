@@ -91,5 +91,5 @@ flutter_assets:
   assets_path:
     - assets/icons/
     - assets/illustrations/
-  output_path: lib/utlis/
+  output_path: lib/core/utlis
   filename: assets.dart

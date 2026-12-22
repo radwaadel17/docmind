@@ -1,22 +1,152 @@
+import 'package:docmind/core/utlis/app_colors.dart';
+import 'package:docmind/core/utlis/assets.dart';
+import 'package:docmind/core/utlis/constants.dart';
+import 'package:docmind/core/utlis/text_styles.dart';
+import 'package:docmind/home/models/document_model.dart';
+import 'package:docmind/home/presentation/widgets/document_card.dart';
+import 'package:docmind/home/presentation/widgets/empty_documents_section.dart';
+import 'package:docmind/home/presentation/widgets/home_filter_chips.dart';
+import 'package:docmind/home/presentation/widgets/home_header.dart';
+import 'package:docmind/home/presentation/widgets/home_top_bar.dart';
+import 'package:docmind/home/presentation/widgets/upload_banner_card.dart';
 import 'package:flutter/material.dart';
 
-class HomeViewBody extends StatelessWidget {
-  const HomeViewBody({super.key});
+enum HomeFilter { all, ready, processing }
+
+class HomeViewBody extends StatefulWidget {
+  const HomeViewBody({
+    super.key,
+    this.greeting = 'Good evening',
+    this.documents = const [],
+    this.onUploadTap,
+    this.onSearchTap,
+    this.onProfileTap,
+    this.onSeeAllTap,
+    this.onDocumentTap,
+  });
+
+  final String greeting;
+  final List<DocumentItem> documents;
+  final VoidCallback? onUploadTap;
+  final VoidCallback? onSearchTap;
+  final VoidCallback? onProfileTap;
+  final VoidCallback? onSeeAllTap;
+  final ValueChanged<DocumentItem>? onDocumentTap;
+
+  @override
+  State<HomeViewBody> createState() => _HomeViewBodyState();
+}
+
+class _HomeViewBodyState extends State<HomeViewBody> {
+  HomeFilter _selectedFilter = HomeFilter.all;
+
+  List<DocumentItem> get _filteredDocuments {
+    switch (_selectedFilter) {
+      case HomeFilter.all:
+        return widget.documents;
+      case HomeFilter.ready:
+        return widget.documents
+            .where((d) => d.status == DocumentStatus.ready)
+            .toList();
+      case HomeFilter.processing:
+        return widget.documents
+            .where((d) => d.status == DocumentStatus.processing)
+            .toList();
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
-    return CustomScrollView(
-      slivers: [
-        SliverFillRemaining(
-          hasScrollBody: false,
-          child: Column(
-            children: [
-              const SizedBox(height: 20),
-              const Text('Home View Body'),
-            ],
+    final readyCount = widget.documents.where((d)=> d.status == DocumentStatus.ready).length ;
+    final processingCount = widget.documents
+        .where((d) => d.status == DocumentStatus.processing)
+        .length;
+    final isEmpty = widget.documents.isEmpty;
+    final visibleDocs = _filteredDocuments;
+
+    return SafeArea(
+      child: CustomScrollView(
+        slivers: [
+          HomeTopBar(
+            userName: 'RA',
+            searchIconSvg: Assets.assetsIconsSearch,
           ),
-        ),
-      ],
+          HomeHeader(widget: widget, isEmpty: isEmpty, readyCount: 
+          readyCount, processingCount: processingCount),
+          if (isEmpty) ...[ // spread operator to include multiple widgets when the condition is true
+            SliverPadding(
+              padding: edgeInsets,
+              sliver: SliverToBoxAdapter(
+                child: EmptyDocumentsSection(onUploadTap: widget.onUploadTap),
+              ),
+            ),
+          ] else ...[
+            SliverPadding(
+              padding: edgeInsets,
+              sliver: SliverToBoxAdapter(
+                child: UploadBannerCard(onTap: widget.onUploadTap),
+              ),
+            ),
+            SliverPadding(
+              padding: edgeInsets,
+              sliver: SliverToBoxAdapter(
+                child: HomeFilterChips(
+                  selectedFilter: _selectedFilter,
+                  onChanged: (filter) => setState(() => _selectedFilter = filter),
+                ),
+              ),
+            ),
+            SliverPadding(
+              padding: edgeInsets,
+              sliver: SliverToBoxAdapter(
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    Text(
+                      'Recent documents',
+                      style: AppTextStyles.textStyle16SemiBold(context).copyWith(color: AppColors.ink),
+                    ),
+                    GestureDetector(
+                      onTap: widget.onSeeAllTap,
+                      child: Text(
+                        'See all',
+                        style: AppTextStyles.textStyle14Regular(context)
+                            .copyWith(color: AppColors.primary),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+            SliverPadding(
+              padding:  edgeInsets,
+              sliver: SliverList.separated(
+                itemCount: visibleDocs.length,
+                separatorBuilder: (_, __) => const SizedBox(height: 12),
+                itemBuilder: (context, index) {
+                  final item = visibleDocs[index];
+                  return DocumentCard(
+                    item: item,
+                    onTap: () => widget.onDocumentTap?.call(item),
+                  );
+                },
+              ),
+            ),
+            SliverToBoxAdapter(
+              child: Padding(
+                padding: edgeInsets,
+                child: Text(
+                  'Answers come with the pages they were found on.',
+                  textAlign: TextAlign.center,
+                  style: AppTextStyles.textStyle13Regular(context),
+                ),
+              ),
+            ),
+          ],
+        ],
+      ),
     );
   }
 }
+
+

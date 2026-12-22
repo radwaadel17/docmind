@@ -1,4 +1,4 @@
-import 'package:docmind/Auth/presentation/views/login_view.dart';
+import 'package:docmind/Auth/presentation/views/register.dart';
 import 'package:docmind/Auth/presentation/views/sign_up_view.dart';
 import 'package:docmind/core/utlis/routes_name.dart';
 import 'package:docmind/home/presentation/views/home_view.dart';

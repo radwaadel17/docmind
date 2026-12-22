@@ -8,11 +8,9 @@ class SocialAuthSection extends StatelessWidget {
   const SocialAuthSection({
     super.key,
     required this.onGoogleTap,
-    this.googleIcon,
   });
 
   final VoidCallback onGoogleTap;
-  final Widget? googleIcon;
 
   @override
   Widget build(BuildContext context) {
@@ -33,7 +31,7 @@ class SocialAuthSection extends StatelessWidget {
           prefixIcon: Assets.assetsIconsGoogle,
           buttonText: 'Continue with Google',
           buttonColor: AppColors.surface,
-          onGetStarted: onGoogleTap,
+          onPressed: onGoogleTap,
          ),
       ],
     );

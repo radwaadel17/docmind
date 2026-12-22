@@ -3,10 +3,12 @@ import 'package:docmind/core/utlis/text_styles.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 
-class RegisterFooter extends StatelessWidget {
-  const RegisterFooter({super.key, required this.onSignInTap});
+class CustomFooter extends StatelessWidget {
+  const CustomFooter({super.key, required this.onPressed, required this.title1, required this.title2});
 
-  final VoidCallback onSignInTap;
+  final VoidCallback onPressed;
+  final String title1 ; 
+  final String title2 ;
 
   @override
   Widget build(BuildContext context) {
@@ -16,14 +18,14 @@ class RegisterFooter extends StatelessWidget {
         text: TextSpan(
           style: baseStyle,
           children: [
-            const TextSpan(text: 'Already have an account? '),
+            TextSpan(text: '$title1 '),
             TextSpan(
-              text: 'Sign in',
+              text: title2,
               style: baseStyle.copyWith(
                 color: AppColors.primary,
                 fontWeight: FontWeight.w600,
               ),
-              recognizer: TapGestureRecognizer()..onTap = onSignInTap,
+              recognizer: TapGestureRecognizer()..onTap = onPressed,
             ),
           ],
         ),

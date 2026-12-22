@@ -1,4 +1,4 @@
-import 'package:docmind/Auth/presentation/widgets/sign_up_view_body.dart';
+import 'package:docmind/Auth/presentation/widgets/sign_in_view_body.dart';
 import 'package:flutter/material.dart';
 
 class SignInView extends StatelessWidget {

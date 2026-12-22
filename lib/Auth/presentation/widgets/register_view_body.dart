@@ -1,10 +1,11 @@
 import 'package:docmind/Auth/presentation/widgets/social_auth_section.dart';
 import 'package:docmind/Auth/presentation/widgets/terms_check_box.dart';
 import 'package:docmind/Auth/presentation/widgets/register_form_fields.dart';
-import 'package:docmind/Auth/presentation/widgets/register_header.dart';
-import 'package:docmind/Auth/presentation/widgets/register_footer.dart';
+import 'package:docmind/Auth/presentation/widgets/custom_header.dart';
+import 'package:docmind/Auth/presentation/widgets/custom_footer.dart';
 import 'package:docmind/core/utlis/app_colors.dart';
 import 'package:docmind/core/utlis/routes_name.dart';
+import 'package:docmind/core/utlis/widgets/back_button_row.dart';
 import 'package:docmind/core/utlis/widgets/custom_app_button.dart';
 import 'package:flutter/material.dart';
 
@@ -62,15 +63,14 @@ class _RegisterViewBodyState extends State<RegisterViewBody> {
   Widget build(BuildContext context) {
     return SafeArea(
       child: SingleChildScrollView(
-        padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 16),
+        padding: const EdgeInsets.symmetric(horizontal: 16,),
         child: Form(
           key: _formKey,
           child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              const _BackButtonRow(),
+              const BackButtonRow(),
               const SizedBox(height: 12),
-              RegisterHeader(logoWidget: widget.logoWidget),
+              CustomHeader(title: 'Create your account', subtitle: 'Free to start. Your files stay private.',),
               const SizedBox(height: 28),
               RegisterFormFields(
                 nameController: _nameController,
@@ -97,19 +97,19 @@ class _RegisterViewBodyState extends State<RegisterViewBody> {
               const SizedBox(height: 20),
               CustomButton(
                 buttonText: 'Create Account',
-                buttonColor: AppColors.primary, onGetStarted: () {
+                buttonColor: AppColors.primary, onPressed: () {
                   _onCreateAccountPressed();
                 },
               ),
               const SizedBox(height: 20),
               SocialAuthSection(
-                googleIcon: widget.googleIcon,
                 onGoogleTap: () {},
               ),
               const SizedBox(height: 24),
-              RegisterFooter(onSignInTap: () {
+              CustomFooter(onPressed: () {
                 Navigator.pushNamed(context, RoutesName.loginScreen);
-              }),
+              }, title1: 'Already have an account?', title2: 'Sign in',),
+              SizedBox(height: 15),
             ],
           ),
         ),
@@ -118,19 +118,3 @@ class _RegisterViewBodyState extends State<RegisterViewBody> {
   }
 }
 
-class _BackButtonRow extends StatelessWidget {
-  const _BackButtonRow();
-
-  @override
-  Widget build(BuildContext context) {
-    return Align(
-      alignment: AlignmentDirectional.centerStart,
-      child: IconButton(
-        onPressed: () {},
-        icon: const Icon(Icons.arrow_back, color: AppColors.ink),
-        padding: EdgeInsets.zero,
-        constraints: const BoxConstraints(),
-      ),
-    );
-  }
-}

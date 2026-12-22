@@ -4,9 +4,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 
 class CustomButton extends StatelessWidget {
-  const CustomButton({super.key, required this.onGetStarted, required this.buttonText, required this.buttonColor, this.prefixIcon});
+  const CustomButton({super.key, required this.onPressed, required this.buttonText, required this.buttonColor, this.prefixIcon});
 
-  final VoidCallback? onGetStarted;
+  final VoidCallback? onPressed;
   final String buttonText ;
   final Color buttonColor ; 
   final String?  prefixIcon ;  
@@ -19,7 +19,7 @@ class CustomButton extends StatelessWidget {
         height: 54,
         width: double.infinity,
         child: ElevatedButton(
-          onPressed: onGetStarted ?? () {},
+          onPressed: onPressed ?? () {},
           style: ElevatedButton.styleFrom(
             
             backgroundColor: buttonColor,

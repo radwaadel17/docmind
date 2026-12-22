@@ -35,13 +35,15 @@ class MobileLayout extends StatelessWidget {
             const SubTitle(),
             Spacer(),
             CustomButton(
-              onGetStarted: () => _onGetStarted(context),
+              onPressed: () => _onGetStarted(context),
               buttonText: 'Get Started',
               buttonColor: AppColors.primary,
             ),
             CustomButton(
               buttonText: 'I already have an account',
-              buttonColor: AppColors.surface, onGetStarted: () {  },
+              buttonColor: AppColors.surface, onPressed: () {  
+                Navigator.pushNamed(context, RoutesName.loginScreen);
+              },
             ),
             Spacer(),
             const PrivacyNote(),

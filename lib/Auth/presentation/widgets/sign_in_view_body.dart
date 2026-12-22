@@ -31,6 +31,13 @@ class _SignInViewBodyState extends State<SignInViewBody> {
     if (!isFormValid) return;
     Navigator.pushReplacementNamed(context, RoutesName.homeScreen);
   }
+
+  @override
+  void dispose() {
+    _emailController.dispose();
+    _passwordController.dispose();
+    super.dispose();
+  }
   @override
   Widget build(BuildContext context) {
     return SingleChildScrollView(

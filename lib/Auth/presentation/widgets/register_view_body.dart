@@ -58,7 +58,6 @@ class _RegisterViewBodyState extends State<RegisterViewBody> {
     if (!isFormValid || !_isTermsAccepted) return;
 
   }
-
   @override
   Widget build(BuildContext context) {
     return SafeArea(

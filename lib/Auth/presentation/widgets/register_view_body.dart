@@ -1,16 +1,17 @@
 import 'package:docmind/Auth/presentation/widgets/social_auth_section.dart';
 import 'package:docmind/Auth/presentation/widgets/terms_check_box.dart';
-import 'package:docmind/Auth/presentation/widgets/Login_form_fields.dart';
-import 'package:docmind/Auth/presentation/widgets/login_header.dart';
-import 'package:docmind/Auth/presentation/widgets/login_footer.dart';
+import 'package:docmind/Auth/presentation/widgets/register_form_fields.dart';
+import 'package:docmind/Auth/presentation/widgets/register_header.dart';
+import 'package:docmind/Auth/presentation/widgets/register_footer.dart';
 import 'package:docmind/core/utlis/app_colors.dart';
+import 'package:docmind/core/utlis/routes_name.dart';
 import 'package:docmind/core/utlis/widgets/custom_app_button.dart';
 import 'package:flutter/material.dart';
 
 
 
-class LoginViewBody extends StatefulWidget {
-  const LoginViewBody({
+class RegisterViewBody extends StatefulWidget {
+  const RegisterViewBody({
     super.key,
     this.logoWidget,
     this.emailIcon,
@@ -27,10 +28,10 @@ class LoginViewBody extends StatefulWidget {
   final Widget? googleIcon;
 
   @override
-  State<LoginViewBody> createState() => _LoginViewBodyState();
+  State<RegisterViewBody> createState() => _RegisterViewBodyState();
 }
 
-class _LoginViewBodyState extends State<LoginViewBody> {
+class _RegisterViewBodyState extends State<RegisterViewBody> {
   final GlobalKey<FormState> _formKey = GlobalKey<FormState>();
 
   final TextEditingController _nameController = TextEditingController();
@@ -69,9 +70,9 @@ class _LoginViewBodyState extends State<LoginViewBody> {
             children: [
               const _BackButtonRow(),
               const SizedBox(height: 12),
-              LoginHeader(logoWidget: widget.logoWidget),
+              RegisterHeader(logoWidget: widget.logoWidget),
               const SizedBox(height: 28),
-              LoginFormFields(
+              RegisterFormFields(
                 nameController: _nameController,
                 emailController: _emailController,
                 passwordController: _passwordController,
@@ -106,7 +107,9 @@ class _LoginViewBodyState extends State<LoginViewBody> {
                 onGoogleTap: () {},
               ),
               const SizedBox(height: 24),
-              LoginFooter(onSignInTap: () {}),
+              RegisterFooter(onSignInTap: () {
+                Navigator.pushNamed(context, RoutesName.loginScreen);
+              }),
             ],
           ),
         ),

@@ -3,8 +3,8 @@ import 'package:docmind/core/utlis/text_styles.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 
-class LoginFooter extends StatelessWidget {
-  const LoginFooter({super.key, required this.onSignInTap});
+class RegisterFooter extends StatelessWidget {
+  const RegisterFooter({super.key, required this.onSignInTap});
 
   final VoidCallback onSignInTap;
 

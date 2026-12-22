@@ -6,8 +6,8 @@ import 'package:docmind/core/utlis/text_styles.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 
-class LoginHeader extends StatelessWidget {
-  const LoginHeader({super.key, this.logoWidget});
+class RegisterHeader extends StatelessWidget {
+  const RegisterHeader({super.key, this.logoWidget});
 
   final Widget? logoWidget;
 

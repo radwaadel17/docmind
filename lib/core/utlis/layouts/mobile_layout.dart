@@ -17,7 +17,7 @@ class MobileLayout extends StatelessWidget {
   final VoidCallback? onSkip;
   final VoidCallback? onAlreadyHaveAccount;
    void _onGetStarted(BuildContext context) {
-    Navigator.pushReplacementNamed(context, RoutesName.loginScreen);
+    Navigator.pushReplacementNamed(context, RoutesName.registerScreen);
   }
 
   @override

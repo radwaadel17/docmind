@@ -4,8 +4,8 @@ import 'package:docmind/core/utlis/text_styles.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 
-class LoginFormFields extends StatelessWidget {
-  const LoginFormFields({
+class RegisterFormFields extends StatelessWidget {
+  const RegisterFormFields({
     super.key,
     required this.nameController,
     required this.emailController,

@@ -1,6 +1,6 @@
 import 'package:docmind/core/utlis/app_colors.dart';
 import 'package:docmind/core/utlis/text_styles.dart';
-import 'package:docmind/home/presentation/widgets/home_view_body.dart';
+import 'package:docmind/home/models/document_model.dart';
 import 'package:flutter/material.dart';
 
 class HomeFilterChips extends StatelessWidget {
@@ -10,15 +10,15 @@ class HomeFilterChips extends StatelessWidget {
     required this.onChanged,
   });
 
-  final HomeFilter selectedFilter;
-  final ValueChanged<HomeFilter> onChanged;
+  final DocumentStatus selectedFilter;
+  final ValueChanged<DocumentStatus> onChanged;
 
   @override
   Widget build(BuildContext context) {
     const items = [
-      (HomeFilter.all, 'All'),
-      (HomeFilter.ready, 'Ready'),
-      (HomeFilter.processing, 'Processing'),
+      (DocumentStatus.all, 'All'),
+      (DocumentStatus.ready, 'Ready'),
+      (DocumentStatus.processing, 'Processing'),
     ];
     return Row(
       children: items.map((entry) {

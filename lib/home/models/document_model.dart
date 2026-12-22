@@ -1,5 +1,5 @@
 
-enum DocumentStatus { ready, processing, failed }
+enum DocumentStatus {all ,  ready, processing, failed }
 
 class DocumentItem {
   const DocumentItem({

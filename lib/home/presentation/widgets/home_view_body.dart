@@ -11,7 +11,6 @@ import 'package:docmind/home/presentation/widgets/home_top_bar.dart';
 import 'package:docmind/home/presentation/widgets/upload_banner_card.dart';
 import 'package:flutter/material.dart';
 
-enum HomeFilter { all, ready, processing }
 
 class HomeViewBody extends StatefulWidget {
   const HomeViewBody({
@@ -38,20 +37,23 @@ class HomeViewBody extends StatefulWidget {
 }
 
 class _HomeViewBodyState extends State<HomeViewBody> {
-  HomeFilter _selectedFilter = HomeFilter.all;
+  DocumentStatus _selectedFilter = DocumentStatus.all;
 
   List<DocumentItem> get _filteredDocuments {
     switch (_selectedFilter) {
-      case HomeFilter.all:
+      case DocumentStatus.all:
         return widget.documents;
-      case HomeFilter.ready:
+      case DocumentStatus.ready:
         return widget.documents
             .where((d) => d.status == DocumentStatus.ready)
             .toList();
-      case HomeFilter.processing:
+      case DocumentStatus.processing:
         return widget.documents
             .where((d) => d.status == DocumentStatus.processing)
             .toList();
+      case DocumentStatus.failed : 
+      return widget.documents.where((d) => d.status 
+      == DocumentStatus.failed).toList();
     }
   }
 

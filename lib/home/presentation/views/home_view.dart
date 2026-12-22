@@ -38,7 +38,7 @@ class _HomeViewState extends State<HomeView> {
   Widget build(BuildContext context) {
     return Scaffold(
       body: HomeViewBody(
-        documents:const [] ,
+        documents: _mockDocuments.isEmpty ? const[] : _mockDocuments ,
         onProfileTap: () {
           setState(() => _isEmptyTest = !_isEmptyTest);
         },

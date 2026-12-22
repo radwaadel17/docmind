@@ -1,0 +1,26 @@
+import 'package:docmind/Auth/presentation/views/login_view.dart';
+import 'package:docmind/core/utlis/routes_name.dart';
+import 'package:docmind/splash_feature/presentation/view/splash_view.dart';
+import 'package:flutter/material.dart';
+
+Route<dynamic> onGenerateRoute(RouteSettings settings) {
+  switch (settings.name) {
+    case RoutesName.splashScreen:
+      return MaterialPageRoute(
+        builder: (_) => const SplashView(),
+        settings: settings,
+      );
+    case RoutesName.loginScreen:
+      return MaterialPageRoute(
+        builder: (_) => const LoginView(),
+        settings: settings,
+      );
+
+    default:
+      return MaterialPageRoute(
+        builder: (_) =>
+            const Scaffold(body: Center(child: Text('Page not found'))),
+        settings: settings,
+      );
+  }
+}

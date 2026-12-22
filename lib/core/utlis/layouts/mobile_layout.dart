@@ -1,3 +1,4 @@
+import 'package:docmind/core/utlis/routes_name.dart';
 import 'package:docmind/splash_feature/presentation/widgets/spalsh_app_bar.dart';
 import 'package:docmind/splash_feature/presentation/widgets/subtitle.dart';
 import 'package:docmind/splash_feature/presentation/widgets/title.dart';
@@ -11,13 +12,13 @@ class MobileLayout extends StatelessWidget {
   const MobileLayout({
     super.key,
     this.onSkip,
-    this.onGetStarted,
     this.onAlreadyHaveAccount,
   });
-
   final VoidCallback? onSkip;
-  final VoidCallback? onGetStarted;
   final VoidCallback? onAlreadyHaveAccount;
+    onGetStarted(BuildContext context) {
+     Navigator.pushReplacementNamed(context, RoutesName.loginScreen);
+}
 
   @override
   Widget build(BuildContext context) {
@@ -34,14 +35,13 @@ class MobileLayout extends StatelessWidget {
             const SubTitle(),
             Spacer(),
             CustomButton(
-              onGetStarted: onGetStarted,
+              onGetStarted: () => onGetStarted(context),
               buttonText: 'Get Started',
               buttonColor: AppColors.primary,
             ),
             CustomButton(
-              onGetStarted: onGetStarted,
               buttonText: 'I already have an account',
-              buttonColor: AppColors.surface,
+              buttonColor: AppColors.surface, onGetStarted: () {  },
             ),
             Spacer(),
             const PrivacyNote(),
@@ -51,6 +51,6 @@ class MobileLayout extends StatelessWidget {
       ),
     );
   }
-}
 
+}
 

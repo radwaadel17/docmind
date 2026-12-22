@@ -26,7 +26,7 @@ class DocMind extends StatelessWidget {
       locale: DevicePreview.locale(context),
       builder: DevicePreview.appBuilder,
       debugShowCheckedModeBanner: false,
-      home: const SpalshView(),
+      home: const SplashView(),
     );
   }
 }

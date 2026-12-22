@@ -6,7 +6,7 @@ import 'package:flutter/material.dart';
 class EmptyDocumentsSection extends StatelessWidget {
   const EmptyDocumentsSection({
     super.key,
-    this.uploadIconSvg = '', // اربطيها بـ Assets.assetsIconsUpload
+    this.uploadIconSvg = '', 
     this.onUploadTap,
   });
 

@@ -1,0 +1,59 @@
+import 'package:docmind/upload/presentation/widgets/step_tile.dart';
+import 'package:flutter/material.dart';
+
+class WhatHappensNextCard extends StatelessWidget {
+  final int totalPages;
+
+  const WhatHappensNextCard({super.key, required this.totalPages});
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(18),
+        border: Border.all(color: const Color(0xFFECECF2)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          const Row(
+            children: [
+              Icon(Icons.auto_awesome, size: 16, color: Color(0xFF6B5CE7)),
+              SizedBox(width: 8),
+              Text(
+                'What happens next',
+                style: TextStyle(
+                  fontSize: 14,
+                  fontWeight: FontWeight.w600,
+                  color: Color(0xFF1F2328),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 16),
+          StepTile(
+            number: 1,
+            title: 'Uploading',
+            subtitle: 'Sent over a secure connection',
+          ),
+          const SizedBox(height: 14),
+          StepTile(
+            number: 2,
+            title: 'Reading document',
+            subtitle: 'All $totalPages pages are indexed',
+          ),
+          const SizedBox(height: 14),
+          StepTile(
+            number: 3,
+            title: 'Summary ready',
+            subtitle: 'Key points, page references, questions',
+          ),
+        ],
+      ),
+    );
+  }
+}
+

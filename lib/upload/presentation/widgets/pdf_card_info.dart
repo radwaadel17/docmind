@@ -62,20 +62,7 @@ class _PdfCardInfoState extends State<PdfCardInfo> {
                     '${widget.item.typeLabel} · ${widget.item.sizeLabel} · ${widget.item.numberOfPages}',
                     style: AppTextStyles.textStyle15Regular(context),
                   ),
-                  if (widget.item.status == DocumentStatus.processing) ...[
-                    const SizedBox(height: 10),
-                    ClipRRect(
-                      borderRadius: BorderRadius.circular(8),
-                      child: LinearProgressIndicator(
-                        value: widget.item.progress,
-                        minHeight: 4,
-                        backgroundColor: AppColors.border,
-                        valueColor: const AlwaysStoppedAnimation(
-                          AppColors.primary,
-                        ),
-                      ),
-                    ),
-                  ],
+                 
                 ],
               ),
             ),

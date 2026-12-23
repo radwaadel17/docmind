@@ -1,11 +1,20 @@
+import 'package:docmind/upload/presentation/views/upload_view.dart';
+import 'package:docmind/upload/presentation/widgets/helpers/status_getter.dart';
 import 'package:docmind/upload/presentation/widgets/step_tile.dart';
 import 'package:flutter/material.dart';
-
-class WhatHappensNextCard extends StatelessWidget {
+enum StepStatus { pending, active, completed, failed }
+class WhatHappensNextCard extends StatefulWidget {
   final int totalPages;
+  final UploadStage uploadStage ;
 
-  const WhatHappensNextCard({super.key, required this.totalPages});
+  const WhatHappensNextCard({super.key, required this.totalPages, required this.uploadStage });
 
+  @override
+  State<WhatHappensNextCard> createState() => _WhatHappensNextCardState();
+}
+
+class _WhatHappensNextCardState extends State<WhatHappensNextCard> {
+   
   @override
   Widget build(BuildContext context) {
     return Container(
@@ -38,18 +47,22 @@ class WhatHappensNextCard extends StatelessWidget {
             number: 1,
             title: 'Uploading',
             subtitle: 'Sent over a secure connection',
+            status: statusForStep(1 , widget.uploadStage),
           ),
           const SizedBox(height: 14),
           StepTile(
             number: 2,
             title: 'Reading document',
-            subtitle: 'All $totalPages pages are indexed',
+            subtitle: 'All ${widget.totalPages} pages are indexed', 
+            status: statusForStep(2 , widget.uploadStage),
+        
           ),
           const SizedBox(height: 14),
           StepTile(
             number: 3,
             title: 'Summary ready',
             subtitle: 'Key points, page references, questions',
+            status: statusForStep(3 , widget.uploadStage),
           ),
         ],
       ),

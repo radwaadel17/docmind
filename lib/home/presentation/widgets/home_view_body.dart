@@ -1,6 +1,7 @@
 import 'package:docmind/core/utlis/app_colors.dart';
 import 'package:docmind/core/utlis/assets.dart';
 import 'package:docmind/core/utlis/constants.dart';
+import 'package:docmind/core/utlis/routes_name.dart';
 import 'package:docmind/core/utlis/text_styles.dart';
 import 'package:docmind/home/models/document_model.dart';
 import 'package:docmind/home/presentation/widgets/document_card.dart';
@@ -56,6 +57,9 @@ class _HomeViewBodyState extends State<HomeViewBody> {
       == DocumentStatus.failed).toList();
     }
   }
+  void _onUploadTap(){
+     Navigator.pushNamed(context, RoutesName.uploadScreen) ; 
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -79,14 +83,14 @@ class _HomeViewBodyState extends State<HomeViewBody> {
             SliverPadding(
               padding: edgeInsets,
               sliver: SliverToBoxAdapter(
-                child: EmptyDocumentsSection(onUploadTap: widget.onUploadTap),
+                child: EmptyDocumentsSection(onUploadTap: _onUploadTap),
               ),
             ),
           ] else ...[
             SliverPadding(
               padding: edgeInsets,
               sliver: SliverToBoxAdapter(
-                child: UploadBannerCard(onTap: widget.onUploadTap),
+                child: UploadBannerCard(onTap: _onUploadTap),
               ),
             ),
             SliverPadding(

@@ -54,7 +54,7 @@ class _UploadViewBodyState extends State<UploadViewBody> {
                         style: AppTextStyles.textStyle15Regular(context),
                       ),
                     ),
-              widget.uploadStage == UploadStage.error ? FileErrorBanner(title: 'We could not read this file', message: 'The PDF looks password-protected or damaged. Unlock it and try again, or pick another file.') : SizedBox.shrink(),
+              widget.uploadStage == UploadStage.error ? FileErrorBanner(title: 'We could not read this file', message: 'The PDF looks password protected or damaged. Unlock it and try again, or pick another file.') : SizedBox.shrink(),
               widget.uploadStage == UploadStage.uploading ||
                       widget.uploadStage == UploadStage.processing
                   ? UploadProgressCard(

@@ -49,12 +49,12 @@ class FileErrorBanner extends StatelessWidget {
               children: [
                 Text(
                   title,
-                  style: AppTextStyles.textStyle15Regular(context).copyWith(color: Colors.red)
+                  style: AppTextStyles.textStyle16SemiBold(context).copyWith(color: Color(0xFFD93025))
                 ),
                 const SizedBox(height: 6),
                 Text(
                   message,
-                  style: AppTextStyles.textStyle15Regular(context).copyWith(color: Colors.red)
+                  style: AppTextStyles.textStyle14Regular(context).copyWith(color: Color(0xFFD93025))
                 ),
               ],
             ),

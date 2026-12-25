@@ -3,6 +3,7 @@ import 'package:docmind/core/utlis/routes_name.dart';
 import 'package:docmind/core/utlis/text_styles.dart';
 import 'package:docmind/home/models/document_model.dart';
 import 'package:docmind/upload/presentation/views/upload_view.dart';
+import 'package:docmind/upload/presentation/widgets/file_error_banner.dart';
 import 'package:docmind/upload/presentation/widgets/pdf_card_info.dart';
 import 'package:docmind/upload/presentation/widgets/upload_progress_card.dart';
 import 'package:docmind/upload/presentation/widgets/upload_top_bar.dart';
@@ -53,6 +54,7 @@ class _UploadViewBodyState extends State<UploadViewBody> {
                         style: AppTextStyles.textStyle15Regular(context),
                       ),
                     ),
+              widget.uploadStage == UploadStage.error ? FileErrorBanner(title: 'We could not read this file', message: 'The PDF looks password-protected or damaged. Unlock it and try again, or pick another file.') : SizedBox.shrink(),
               widget.uploadStage == UploadStage.uploading ||
                       widget.uploadStage == UploadStage.processing
                   ? UploadProgressCard(

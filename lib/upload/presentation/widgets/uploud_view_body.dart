@@ -1,4 +1,5 @@
 import 'package:docmind/core/utlis/constants.dart';
+import 'package:docmind/core/utlis/routes_name.dart';
 import 'package:docmind/core/utlis/text_styles.dart';
 import 'package:docmind/home/models/document_model.dart';
 import 'package:docmind/upload/presentation/views/upload_view.dart';
@@ -20,8 +21,8 @@ class _UploadViewBodyState extends State<UploadViewBody> {
     id: '5',
     title: 'Annual_report_2026',
     typeLabel: 'PDF',
-    sizeLabel: '4.2',
-    dateLabel: '25 March',
+    sizeLabel: '4.2M',
+    dateLabel: '25/11/2026',
     status: DocumentStatus.processing,
     numberOfPages: 62,
     progress: 0.2,
@@ -36,7 +37,11 @@ class _UploadViewBodyState extends State<UploadViewBody> {
             children: [
               UploadTopBar(uploadStage: widget.uploadStage), //Cubit handle
               SizedBox(height: 40),
-              PdfCardInfo(item: item),
+              GestureDetector(
+                onTap: (){
+                  Navigator.pushNamed(context, RoutesName.summaryScreen);
+                },
+                child: PdfCardInfo(item: item)),
               SizedBox(height: 20),
               widget.uploadStage != UploadStage.fileSelected
                   ? SizedBox.shrink()

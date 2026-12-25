@@ -59,7 +59,7 @@ class _PdfCardInfoState extends State<PdfCardInfo> {
                   ),
                   const SizedBox(height: 4),
                   Text(
-                    '${widget.item.typeLabel} · ${widget.item.sizeLabel} · ${widget.item.numberOfPages}',
+                    '${widget.item.typeLabel} · ${widget.item.sizeLabel} · ${widget.item.numberOfPages} Pages',
                     style: AppTextStyles.textStyle15Regular(context),
                   ),
                  

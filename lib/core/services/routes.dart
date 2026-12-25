@@ -3,6 +3,7 @@ import 'package:docmind/Auth/presentation/views/sign_up_view.dart';
 import 'package:docmind/core/utlis/routes_name.dart';
 import 'package:docmind/home/presentation/views/home_view.dart';
 import 'package:docmind/splash_feature/presentation/view/splash_view.dart';
+import 'package:docmind/summary/presentation/views/summary_view.dart';
 import 'package:docmind/upload/presentation/views/upload_view.dart';
 import 'package:flutter/material.dart';
 
@@ -33,7 +34,11 @@ Route<dynamic> onGenerateRoute(RouteSettings settings) {
         builder: (_) => const UploadView(),
         settings: settings,
       );
-
+       case RoutesName.summaryScreen:
+      return MaterialPageRoute(
+        builder: (_) => const SummaryView(),
+        settings: settings,
+      );
     default:
       return MaterialPageRoute(
         builder: (_) =>

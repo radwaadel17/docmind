@@ -19,10 +19,11 @@ StepStatus statusForStep(int stepNumber, UploadStage uploadStage) {
       switch (uploadStage) {
         case UploadStage.fileSelected:
         case UploadStage.uploading:
-        case UploadStage.error:
           return StepStatus.pending;
         case UploadStage.processing:
           return StepStatus.active;
+        case UploadStage.error:
+          return StepStatus.failed ;
         case UploadStage.success:
           return StepStatus.completed;
       }
@@ -31,8 +32,9 @@ StepStatus statusForStep(int stepNumber, UploadStage uploadStage) {
         case UploadStage.fileSelected:
         case UploadStage.uploading:
         case UploadStage.processing:
-        case UploadStage.error:
           return StepStatus.pending;
+        case UploadStage.error:
+          return StepStatus.failed;
         case UploadStage.success:
           return StepStatus.completed;
       }

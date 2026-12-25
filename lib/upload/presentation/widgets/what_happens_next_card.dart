@@ -1,5 +1,5 @@
 import 'package:docmind/upload/presentation/views/upload_view.dart';
-import 'package:docmind/upload/presentation/widgets/helpers/status_getter.dart';
+import 'package:docmind/upload/presentation/widgets/helpers/status_method.dart';
 import 'package:docmind/upload/presentation/widgets/step_tile.dart';
 import 'package:flutter/material.dart';
 enum StepStatus { pending, active, completed, failed }

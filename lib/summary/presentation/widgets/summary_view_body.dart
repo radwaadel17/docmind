@@ -1,3 +1,4 @@
+import 'package:docmind/core/utlis/constants.dart';
 import 'package:flutter/material.dart';
 
 class SummaryViewBody extends StatelessWidget {
@@ -5,6 +6,11 @@ class SummaryViewBody extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return CustomScrollView() ;
+    return Padding(
+      padding: edgeInsets,
+      child: CustomScrollView(
+        slivers: [],
+      ),
+    ) ;
   }
 }

@@ -2,6 +2,7 @@ import 'package:docmind/upload/presentation/widgets/what_happens_next_card.dart'
 import 'package:flutter/material.dart';
 
 
+
 class StepTile extends StatelessWidget {
   final int number;
   final String title;

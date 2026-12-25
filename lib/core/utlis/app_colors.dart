@@ -24,4 +24,8 @@ class AppColors {
   static const Color success = Color(0xFF12B76A);
 
   static const Color error = Color(0xFFD92D20);
+
+  static const backgroundColor = Color(0xFFFFF5F3);
+  static const borderColor = Color(0xFFFADAD4);
+  static const iconTileColor = Color(0xFFFDE6E2);
 }

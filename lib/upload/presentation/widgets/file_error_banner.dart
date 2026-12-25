@@ -1,3 +1,5 @@
+import 'package:docmind/core/utlis/app_colors.dart';
+import 'package:docmind/core/utlis/text_styles.dart';
 import 'package:flutter/material.dart';
 
 class FileErrorBanner extends StatelessWidget {
@@ -14,18 +16,14 @@ class FileErrorBanner extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    const backgroundColor = Color(0xFFFFF5F3);
-    const borderColor = Color(0xFFFADAD4);
-    const iconTileColor = Color(0xFFFDE6E2);
-    const titleColor = Color(0xFF7A1C12);
-    const bodyColor = Color(0xFFA84A3E);
+
 
     final content = Container(
       padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
       decoration: BoxDecoration(
-        color: backgroundColor,
+        color: AppColors.backgroundColor,
         borderRadius: BorderRadius.circular(24),
-        border: Border.all(color: borderColor, width: 1.5),
+        border: Border.all(color: AppColors.borderColor, width: 1.5),
       ),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -34,18 +32,13 @@ class FileErrorBanner extends StatelessWidget {
             width: 56,
             height: 56,
             decoration: BoxDecoration(
-              color: iconTileColor,
+              color: AppColors.iconTileColor,
               borderRadius: BorderRadius.circular(16),
             ),
             alignment: Alignment.center,
-            child: const Text(
+            child:  Text(
               '!',
-              style: TextStyle(
-                color: titleColor,
-                fontSize: 22,
-                fontWeight: FontWeight.w700,
-                height: 1,
-              ),
+              style: AppTextStyles.textStyle15Regular(context).copyWith(color: Colors.red) ,
             ),
           ),
           const SizedBox(width: 16),
@@ -56,23 +49,12 @@ class FileErrorBanner extends StatelessWidget {
               children: [
                 Text(
                   title,
-                  style: const TextStyle(
-                    color: titleColor,
-                    fontSize: 20,
-                    fontWeight: FontWeight.w700,
-                    height: 1.25,
-                    letterSpacing: -0.2,
-                  ),
+                  style: AppTextStyles.textStyle15Regular(context).copyWith(color: Colors.red)
                 ),
                 const SizedBox(height: 6),
                 Text(
                   message,
-                  style: const TextStyle(
-                    color: bodyColor,
-                    fontSize: 16,
-                    fontWeight: FontWeight.w400,
-                    height: 1.4,
-                  ),
+                  style: AppTextStyles.textStyle15Regular(context).copyWith(color: Colors.red)
                 ),
               ],
             ),
